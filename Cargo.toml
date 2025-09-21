@@ -11,14 +11,14 @@ crate-type = ["cdylib"]
 __plugin = []
 
 [dependencies]
-anyhow = "1.0.98"
-console_error_panic_hook = "0.1.7"
-js-sys = "0.3.77"
-serde = { version = "1.0.219", features = ["derive"] }
-serde-wasm-bindgen = {version = "0.6.5"}
+anyhow = "=1.0.98"
+console_error_panic_hook = "=0.1.7"
+js-sys = "=0.3.77"
+serde = { version = "=1.0.219", features = ["derive"] }
+serde-wasm-bindgen = {version = "=0.6.5"}
 # enable the js flag for the getrandom transitive dependency
-getrandom = { version = "0.3.3", features = ["wasm_js"] }
-swc_core = { version = "27.0.0", features = [
+getrandom = { version = "=0.3.3", features = ["wasm_js"] }
+swc_core = { version = "=27.0.6", features = [
     "ecma_ast_serde",
     "binding_macro_wasm",
     "common",
@@ -26,8 +26,8 @@ swc_core = { version = "27.0.0", features = [
     "ecma_visit",
     "ecma_parser"
 ] }
-wasm-bindgen = "0.2"
-swc_ecma_parser = "15.0.2"
+wasm-bindgen = "=0.2"
+swc_ecma_parser = "=15.0.2"
 
 [dev-dependencies]
-wasm-bindgen-test = "0.3.50"
+wasm-bindgen-test = "=0.3.50"
