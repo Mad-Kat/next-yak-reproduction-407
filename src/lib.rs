@@ -2,7 +2,7 @@ use serde::Serialize;
 use swc_core::base::config::Options;
 use swc_core::binding_macros::wasm;
 use swc_core::binding_macros::wasm::compiler;
-use swc_core::ecma::parser::{Parser, StringInput, lexer::Lexer};
+use swc_core::ecma::parser::{lexer::Lexer, Parser, StringInput};
 use wasm_bindgen::prelude::*;
 
 #[wasm_bindgen(js_name = "debugTransform")]
@@ -39,7 +39,7 @@ mod tests {
     use wasm_bindgen_test::*;
 
     #[wasm_bindgen_test]
-    fn test_debug_transform_direct() {
+    fn _test_debug_transform_direct() {
         let result = debug_transform_direct();
 
         // The result should be a JsValue that can be converted to a string
